@@ -1,3 +1,3 @@
-Welcome to the Livinglab-PuebloViejo wiki!
+¡Bienvenidos a la wiki sobre un laboratorio vivo en Puebloviejo, Colombia!
 
-This wiki contains definitions and further background information on the involved community, actors and organizations. 
+Este wiki contiene definiciones y más información sobre la comunidad, los actores y las organizaciones implicadas. 
