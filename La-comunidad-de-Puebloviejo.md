@@ -16,3 +16,11 @@ Posee una extensión de 691 Km², de los cuales más del 64% corresponden a cuer
 
 # Demografía y población
 La pirámide poblacional del municipio de Puebloviejo refleja el comportamiento de una población en crecimiento, de acuerdo con la población proyectada DANE 2005- 2020, la cual observa una base ancha por aumento el cual es sostenido en la población 0 a 4 años, indicador de una tasa de natalidad alta y una mortalidad estable. La mayor proporción se observa en los rangos que van de 5 a 9 años prolongados hasta los grupos de edad de 25 a 29 años; en el grupo de población de 10 a 14 años se evidencia una mayor proporción en retrospectiva con el año 2005 y mayor a la estimada para 2020. En cuanto a la distribución de la población por sexo, el masculino predomina en los diferentes grupos de edad. Sin embargo, el predomino del sexo femenino se nota de manera discreta en los grupos de 70 y más años.
+Adicionalmente es de tener presente que conforme a las cifras del DANE se estima que la población negra, mulata o Afrocolombiana represente el 8,5% de del censo poblacional del municipio, con aproximadamente 2.113 personas.
+
+
+# Cultura
+Una de las mayores manifestaciones culturales son sus fiestas y festivales, entre las que se cuenta con el Festival del Periquillo y las Fiestas de San José, estas tienen lugar en la cabecera municipal. 
+
+El Municipio de Puebloviejo cuenta con una riqueza ancestral de poetas y decimeros, que se ha venido perdiendo porque no se le ha dado la relevancia, ni la importancia a sus cultores, varios de ellos han fallecido y aún hay muchos otros que conviven en sin el reconocimiento artístico merecido y sin poder habilitar espacios que permitan deleitar a las nuevas generaciones, en procura de heredar estas habilidades de la composición. En materia de infraestructura el municipio de Puebloviejo cuenta con dos (2) casas de la cultura en la cabecera municipal, dos (02) bibliotecas públicas, una (1) en la cabecera municipal y otra en Tasajera, pero no cuenta con escenario para realizar de eventos culturales de gran envergadura.
+
