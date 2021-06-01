@@ -1,0 +1,1 @@
+![Project Logo, showing a fisherman with the traditional fishernet (attarraya) ](https://github.com/Hemmingways/Livinglab-PuebloViejo/blob/main/LOGO.jpg)
