@@ -10,4 +10,9 @@ Puebloviejo es un municipio que se encuentra ubicado al Norte del Colombia, espe
 
 Geográficamente el Municipio de Puebloviejo se encuentra ubicado en la Zona Noroccidental del Departamento de Magdalena, a orillas de la Ciénaga Grande de Santa Marta y el Mar Caribe, su desarrollo urbanístico se ha generado a lado y lado de la carretera troncal del Caribe que une las ciudades de Barranquilla y Santa Marta; dista de Santa Marta a 38 kilómetros y de Barranquilla a 56 kilómetros y a 1426 kilómetros de la capital del país Bogotá D.C.
 
-#
+# Geografía
+
+Posee una extensión de 691 Km², de los cuales más del 64% corresponden a cuerpos de agua, distinguiéndose la Ciénaga grande de Santa Marta, la Ciénaga de Sevillano, Ciénaga El Chino entre otros cuerpos menores y el espacio restante, tan solo el 36%, se constituyen en zona firme (incluyendo zonas pantanosas), tiene una altitud de 1m sobre el nivel del mar en la cabecera urbana.
+
+# Demografía y población
+La pirámide poblacional del municipio de Puebloviejo refleja el comportamiento de una población en crecimiento, de acuerdo con la población proyectada DANE 2005- 2020, la cual observa una base ancha por aumento el cual es sostenido en la población 0 a 4 años, indicador de una tasa de natalidad alta y una mortalidad estable. La mayor proporción se observa en los rangos que van de 5 a 9 años prolongados hasta los grupos de edad de 25 a 29 años; en el grupo de población de 10 a 14 años se evidencia una mayor proporción en retrospectiva con el año 2005 y mayor a la estimada para 2020. En cuanto a la distribución de la población por sexo, el masculino predomina en los diferentes grupos de edad. Sin embargo, el predomino del sexo femenino se nota de manera discreta en los grupos de 70 y más años.
