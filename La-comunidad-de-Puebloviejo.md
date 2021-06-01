@@ -24,3 +24,21 @@ Una de las mayores manifestaciones culturales son sus fiestas y festivales, entr
 
 El Municipio de Puebloviejo cuenta con una riqueza ancestral de poetas y decimeros, que se ha venido perdiendo porque no se le ha dado la relevancia, ni la importancia a sus cultores, varios de ellos han fallecido y aún hay muchos otros que conviven en sin el reconocimiento artístico merecido y sin poder habilitar espacios que permitan deleitar a las nuevas generaciones, en procura de heredar estas habilidades de la composición. En materia de infraestructura el municipio de Puebloviejo cuenta con dos (2) casas de la cultura en la cabecera municipal, dos (02) bibliotecas públicas, una (1) en la cabecera municipal y otra en Tasajera, pero no cuenta con escenario para realizar de eventos culturales de gran envergadura.
 
+# Sector económico y empleo
+En el Municipio de Puebloviejo la actividad comercial se encuentra constituida por los productos como el Pescado, los Mariscos, la Palma Africana y la Sal Marina en minina escala derivada de la extracción artesanal en los playones que se extienden al oriente del casco urbano y en Tasajeras. Los espacios para las actividades de comercio se presentan en el mercado de Tasajeras, sobre la Troncal del caribe en puestos o cambuches improvisados, en algunas viviendas del municipio y los demás productos son comercializados en los municipios de Ciénaga y en el Distrito de Santa Marta en la modalidad de vendedores ambulantes en los mercados y en las calles; otros comercializan por mayor en Barranquilla, Ciénaga y otros destinos del país.
+Actividades principales: Pesca artesanal y agricultura a menor escala, minas de piedra caliza, salinas, mármol y arcilla para la producción de ladrillos, comercio informal en la carretera.
+Problemáticas: 
+Alto grado de marginación, conflicto armado y desplazamiento. 
+Conflictos por el uso de la tierra con empresas producción de plátanos y palmeras, ganaderos.
+Trabajo individualizado por parte del gremio de pescadores que no suman esfuerzos significativos. 
+Ingresos económicos de las familias muy por debajo del salario mínimo del país.
+Tala de manglares para construcción y uso de combustibles en las viviendas. 
+Contaminación por residuos sólidos y material orgánicos.
+
+# Vivienda
+Cerca del 32.5% de los hogares del Municipio de Puebloviejo se encuentran en situación de déficit cualitativo, de acuerdo con las cifras del Censo DANE 2005, la principal razón es la carencia de algunos servicios públicos domiciliarios. El acceso a los servicios, especialmente a acueducto y saneamiento básico se convierte en un factor crítico para el mejoramiento de las condiciones de vida de las familias, por ende de la calidad de su salud. Dadas las condiciones de salubridad, al no contar con un adecuado sistema de eliminación de excretas las condiciones higiénicas de las viviendas son precarias, sometiendo a sus residentes a diversos riesgos a la salud.
+
+El 57,4% de los hogares del municipio están en déficit cuantitativo, razón principal
+de este déficit es por cohabitación (otros hogares dentro de la vivienda).
+
+
