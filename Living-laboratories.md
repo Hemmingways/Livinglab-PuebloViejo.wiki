@@ -1,1 +1,0 @@
-Our definition of living labs to be added later
