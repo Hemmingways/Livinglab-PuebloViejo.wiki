@@ -1,5 +1,8 @@
 El acceso a la electricidad se mide en función de la combinación de siete atributos de energía en seis niveles de acceso con requisitos mínimos por nivel de acceso a la electricidad.
 
+Este cuestionario fue desarollado por el ESMAP/World Bank. 
+
+
 ### 7 aspetos
 Capacidad: ¿Qué electrodomésticos puedo alimentar/utilizar/conectar?
 disponibilidad: ¿La energía está disponible cuando la necesito?
