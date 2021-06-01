@@ -20,7 +20,7 @@ Adicionalmente es de tener presente que conforme a las cifras del DANE se estima
 
 
 # Cultura
-Una de las mayores manifestaciones culturales son sus fiestas y festivales, entre las que se cuenta con el Festival del Periquillo y las Fiestas de San José, estas tienen lugar en la cabecera municipal. 
+Una de las mayores manifestaciones culturales son sus fiestas y festivales, entre las que se cuenta con el **Festival del Periquillo y las Fiestas de San José**, estas tienen lugar en la cabecera municipal. 
 
 El Municipio de Puebloviejo cuenta con una riqueza ancestral de poetas y decimeros, que se ha venido perdiendo porque no se le ha dado la relevancia, ni la importancia a sus cultores, varios de ellos han fallecido y aún hay muchos otros que conviven en sin el reconocimiento artístico merecido y sin poder habilitar espacios que permitan deleitar a las nuevas generaciones, en procura de heredar estas habilidades de la composición. En materia de infraestructura el municipio de Puebloviejo cuenta con dos (2) casas de la cultura en la cabecera municipal, dos (02) bibliotecas públicas, una (1) en la cabecera municipal y otra en Tasajera, pero no cuenta con escenario para realizar de eventos culturales de gran envergadura.
 
