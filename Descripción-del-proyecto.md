@@ -13,4 +13,3 @@ El objetivo de este proyecto de seguimiento es ahora establecer un diagnóstico 
 
 
 
-![sdg7](https://user-images.githubusercontent.com/82037770/120480612-8a2f9780-c3af-11eb-8e33-50d892891d79.png)
