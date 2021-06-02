@@ -12,5 +12,7 @@ Accesibilidad: ¿Puedo permitirme comprar la cantidad mínima de electricidad?
 Formalidad/legalidad: ¿El servicio se presta formalmente o mediante conexiones informales?
 Salud y seguridad: ¿Es seguro utilizar mi servicio de electricidad o corro el riesgo de sufrir lesiones por utilizar este servicio?
 
+![Attributes of the Multi-Tier-Framework](https://github.com/Hemmingways/Livinglab-PuebloViejo/blob/main/MTF_Attributes.PNG.jpg)
+
 
 ### 5 niveles
