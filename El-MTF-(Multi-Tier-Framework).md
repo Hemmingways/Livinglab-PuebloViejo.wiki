@@ -32,3 +32,6 @@ Este cuestionario fue desarollado por el ESMAP/World Bank.
 
 
 ### 5 niveles
+
+![tiers_MTF](https://user-images.githubusercontent.com/82037770/120478152-d6c5a380-c3ac-11eb-9643-72a796ee2f91.PNG)
+
