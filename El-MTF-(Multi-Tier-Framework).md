@@ -11,7 +11,7 @@ Cualidad: ¿Las fluctuaciones de tensión dañarán mis aparatos?
 Accesibilidad: ¿Puedo permitirme comprar la cantidad mínima de electricidad? 
 Formalidad/legalidad: ¿El servicio se presta formalmente o mediante conexiones informales?
 Salud y seguridad: ¿Es seguro utilizar mi servicio de electricidad o corro el riesgo de sufrir lesiones por utilizar este servicio?
-(![Attributes of the MTF](https://github.com/Hemmingways/Livinglab-PuebloViejo/blob/main/MTF_Attributes.PNG.jpg))
+![MTF_Attributes](https://user-images.githubusercontent.com/82037770/120475343-8731a880-c3a9-11eb-8d40-db1f09ecb0e6.PNG)
 
 
 ### 5 niveles
